@@ -31,12 +31,17 @@ const Sidebar = () => {
           alt="menu-icon"
         />
         <div onClick={() => newChat()} className="new-chat">
-          <img src={assets.plus_icon} alt="" />
+          <img
+            src={assets.plus_icon}
+            alt="plus-icon"
+            width="10px"
+            height="25px"
+          />
           {extended ? <p>New Chat</p> : null}
         </div>
         {extended ? (
           <div className="recent">
-            <p className="recent-title">Recent</p>
+            <p className="recent-title solo">Recent</p>
             {prevPrompts.map((item, index) => {
               return (
                 <div onClick={() => loadPrompt(item)} className="recent-entry">

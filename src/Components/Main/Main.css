@@ -4,10 +4,6 @@
   padding-bottom: 15vh;
   position: relative;
 }
-.main.dark {
-  background-color: #121212; /* Dark background */
-  color: #ffffff; /* Default text in dark theme */
-}
 
 .main .nav {
   display: flex;
@@ -54,6 +50,7 @@
   height: 180px;
   padding: 15px;
   background-color: #e7ecf4;
+  color: black;
   border-radius: 15px;
   position: relative;
   cursor: pointer;
@@ -139,7 +136,10 @@
   display: flex;
   align-items: center;
   gap: 20px;
+  font-weight: bold;
+  font-size: 18px;
 }
+
 .result img {
   width: 40px;
   border-radius: 50%;
@@ -157,6 +157,7 @@
   flex-direction: column;
   gap: 10px;
 }
+
 .loader hr {
   border-radius: 4px;
   border: none;

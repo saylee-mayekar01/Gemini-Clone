@@ -23,7 +23,8 @@
 /* DARK */
 [data-theme="dark"] {
   --popup-bg: #1f2937;
-  --text-color: #000000;
+  /* --text-color: #000000; */
+  --text-color: #ffffff;
   background-color: #111827;
 }
 
